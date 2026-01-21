@@ -2,7 +2,7 @@
 require('dotenv').config({ path: require('path').join(__dirname, '.env') });
 
 const { Connection, Keypair, PublicKey } = require('@solana/web3.js');
-const { PumpFunSDK } = require('@pump-fun/pump-sdk');
+const { PumpSdk } = require('@pump-fun/pump-sdk');
 const TwitterMonitor = require('./twitter-monitor');
 const AIService = require('./ai-service');
 const fs = require('fs');
@@ -43,7 +43,7 @@ class TokenAutoLauncher {
     }
 
     // Initialize PumpFun SDK
-    this.pumpSdk = new PumpFunSDK(this.connection);
+    this.pumpSdk = new PumpSdk(this.connection);
 
     // Initialize Twitter monitor
     this.twitterMonitor = new TwitterMonitor(this.config.xAccounts);
