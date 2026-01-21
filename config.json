@@ -1,0 +1,45 @@
+{
+  "xAccounts": [
+    "AP",
+    "Reuters",
+    "BBCBreaking",
+    "BBCNews",
+    "cnnbrk",
+    "nytimes",
+    "WSJ",
+    "TheEconomist",
+    "NPR",
+    "CoinDesk",
+    "Cointelegraph",
+    "TheBlock__",
+    "MessariCrypto",
+    "glassnode",
+    "cryptoquant_com",
+    "WatcherGuru",
+    "CoinMarketCap",
+    "BitcoinMagazine",
+    "DecryptMedia",
+    "VitalikButerin",
+    "cz_binance",
+    "aantonop",
+    "APompliano",
+    "saylor",
+    "realDonaldTrump",
+    "elonmusk"
+  ],
+  "solana": {
+    "rpcUrl": "https://api.mainnet-beta.solana.com",
+    "keypairPath": "./keypair.json"
+  },
+  "pump": {
+    "priorityFee": 0.0001
+  },
+  "monitoring": {
+    "pollIntervalSeconds": 60,
+    "keywords": []
+  },
+  "ai": {
+    "generateImages": true,
+    "imageStyle": "crypto, professional, modern"
+  }
+}

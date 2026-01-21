@@ -1,0 +1,31 @@
+# Environment and secrets
+.env
+keypair.json
+*.key
+
+# Runtime data
+processed_tweets.json
+launches.json
+token_images/
+
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build outputs
+dist/
+build/
+CREDENTIALS_SECURE.txt

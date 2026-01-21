@@ -1,0 +1,45 @@
+===================================================
+COPY-PASTE THESE ENVIRONMENT VARIABLES TO RAILWAY
+===================================================
+
+X_API_KEY=<your_x_api_key>
+X_API_SECRET=<your_x_api_secret>
+X_ACCESS_TOKEN=<your_x_access_token>
+X_ACCESS_SECRET=<your_x_access_secret>
+X_BEARER_TOKEN=<your_x_bearer_token>
+SOLANA_RPC_URL=https://api.mainnet-beta.solana.com
+SOLANA_PRIVATE_KEY=<your_solana_private_key>
+ANTHROPIC_API_KEY=<your_anthropic_api_key>
+
+===================================================
+WALLET ADDRESS (FUND WITH SOL BEFORE DEPLOYING)
+===================================================
+
+EgNGuC7wxz8nPQhAjgBFsMuvtZQWu4ozqrVypeQ5B7r6
+
+Check balance: https://solscan.io/account/EgNGuC7wxz8nPQhAjgBFsMuvtZQWu4ozqrVypeQ5B7r6
+
+===================================================
+HOW TO DEPLOY TO RAILWAY.APP
+===================================================
+
+1. Go to: https://railway.app/new
+2. Create new project (connect GitHub or upload files)
+3. Click "Variables" tab
+4. Click "Raw Editor"
+5. Paste the environment variables above
+6. Click "Save"
+7. Click "Deploy"
+8. Watch logs for "Bot initialized successfully!"
+
+===================================================
+IMPORTANT NOTES
+===================================================
+
+- Bot creates tokens automatically (no initial buy)
+- Cost: ~0.005 SOL (~$0.50) per token
+- Monitors 26 accounts, polls every 60 seconds
+- Expected activity: 50-200 tokens/day
+- FUND WALLET BEFORE DEPLOYING!
+
+===================================================
